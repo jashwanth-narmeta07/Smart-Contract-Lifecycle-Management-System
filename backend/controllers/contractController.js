@@ -76,9 +76,7 @@ exports.createContract = async (req, res, next) => {
 
     // For managers we use their own department as a default; for employees we
     // trust the submitted value but trim it to avoid stray whitespace issues.
-    const department = req.user.role === 'manager'
-      ? (req.user.department || '').trim()
-      : (req.body.department || req.user.department || '').trim();
+   const department = (req.body.department || req.user.department || '').trim();
 
     const contractData = {
       ...req.body,
