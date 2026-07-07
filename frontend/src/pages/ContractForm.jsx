@@ -90,7 +90,7 @@ export default function ContractForm() {
             <div>
               <label className="label">Department *</label>
               <input name="department" required value={form.department} onChange={handle} className="input"
-                placeholder="e.g. Legal, IT, Finance" readOnly={isManager} disabled={isManager} />
+                placeholder="e.g. Legal, IT, Finance" readOnly={false} disabled={false} />
             </div>
           </div>
           <div>
